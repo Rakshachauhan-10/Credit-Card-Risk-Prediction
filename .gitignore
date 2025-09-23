@@ -1,0 +1,4 @@
+.venv
+.idea
+Dev_data_to_be_shared.csv
+validation_data_to_be_shared.csv
